@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Ecoar · Corregedoria Regional da Justiça Federal da 1ª Região</title>
-<meta name="description" content="Painéis dos projetos do Ecoar, programa da Corregedoria Regional da Justiça Federal da 1ª Região.">
+<meta name="description" content="Portal dos painéis do Ecoar, programa da Corregedoria Regional da Justiça Federal da 1ª Região.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
 <style>
 *{box-sizing:border-box}
@@ -20,12 +20,14 @@ h1{margin:0}h1 img{display:block;width:min(300px,70vw);height:auto}
 .inst img{display:block;height:46px;width:auto}
 main.w{flex:1;padding-top:36px;padding-bottom:44px}
 h2{margin:0 0 16px;font-size:25px;color:#3159A1}
-.proj{display:block;max-width:560px;background:#fff;border:1px solid #dde3ec;border-radius:12px;padding:24px;text-decoration:none;color:inherit}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.seg{margin-top:36px;margin-bottom:4px}.nota{margin:0 0 16px;color:#4d5868}
+.proj{display:flex;flex-direction:column;background:#fff;border:1px solid #dde3ec;border-radius:12px;padding:24px;text-decoration:none;color:inherit}
 .proj:hover{border-color:#3159A1}
 .proj b{display:block;font-size:22px;line-height:1.3}
 .proj p{margin:8px 0 14px;color:#4d5868}
-.proj span{color:#3159A1;font-weight:600;text-decoration:underline}
+.proj span{margin-top:auto;color:#3159A1;font-weight:600;text-decoration:underline}
 footer{padding:22px 0;background:#fff;border-top:1px solid #dde3ec;font-size:14px;color:#4d5868}footer p{margin:0;max-width:62em}
+@media(max-width:720px){.grade{grid-template-columns:1fr}}
 @media(max-width:560px){.w{padding-left:16px;padding-right:16px}.sub{font-size:17px}.inst img{height:38px}}
 </style>
 </head>
@@ -36,8 +38,16 @@ footer{padding:22px 0;background:#fff;border-top:1px solid #dde3ec;font-size:14p
 <div class="inst"><span>Corregedoria Regional da<br>Justiça Federal da 1ª Região</span><img src="img/jf-branco.png" width="1079" height="255" alt="Justiça Federal, Tribunal Regional Federal da 1ª Região"></div>
 </div></header>
 <main class="w">
-<h2>Projetos</h2>
+<h2>Painéis da Corregedoria Regional</h2>
+<div class="grade">
 <a class="proj" href="julgamento-efetivo/"><b>Julgamento Efetivo</b><p>Apoio ao julgamento dos processos mais antigos da Meta 2, junto às varas federais que aceitam a colaboração.</p><span>Abrir o painel</span></a>
+<a class="proj" href="https://nat-ambiental-trf1.github.io/"><b>Justiça Verde e NAT Ambiental</b><p>Gestão colaborativa dos processos ambientais e climáticos: acervo das varas da Amazônia Legal, decisões, estudos técnicos e notícias.</p><span>Abrir o painel</span></a>
+</div>
+<h2 class="seg">Painel do Conselho da Justiça Federal</h2>
+<p class="nota">Iniciativa do CJF, com participação de magistrados da 1ª Região. Não é projeto da Corregedoria Regional.</p>
+<div class="grade">
+<a class="proj" href="https://uniformizacao-previdenciaria-cjf.github.io/"><b>Observatório Previdenciário</b><p>Divergências em matéria previdenciária que pedem uniformização de entendimentos, incluída a dupla competência.</p><span>Abrir o painel</span></a>
+</div>
 </main>
 <footer><div class="w"><p>Página de trabalho da Corregedoria Regional, sem caráter oficial. Não substitui o portal do <a href="https://www.trf1.jus.br/">Tribunal Regional Federal da 1ª Região</a>.</p></div></footer>
 </body>
