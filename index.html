@@ -32,7 +32,24 @@ h2{margin:0 0 16px;font-size:25px;color:#3159A1}
 .proj p{margin:8px 0 14px;color:#4d5868}
 .proj span{margin-top:auto;color:#3159A1;font-weight:600;text-decoration:underline}
 footer{padding:22px 0;background:#fff;border-top:1px solid #dde3ec;font-size:14px;color:#4d5868}footer p{margin:0;max-width:62em}
-@media(max-width:720px){.grade{grid-template-columns:1fr}}
+h3{margin:28px 0 12px;font-size:19px;color:#1c2531}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pj{background:#fff;border:1px solid #dde3ec;border-radius:12px;padding:20px 22px}
+.pj h4{margin:0;font-size:18px;line-height:1.35}.pj p{margin:8px 0 12px;color:#4d5868}
+.pj dl{margin:0;font-size:14px;line-height:1.5}.pj dt{font-weight:600;color:#3159A1}.pj dd{margin:0 0 6px;overflow-wrap:anywhere}
+.pj dt span{font-weight:400;color:#4d5868}.pj dt span::before{content:"· "}.pj a{font-weight:600;font-size:15px}
+.sit{display:inline-block;margin-bottom:8px;padding:2px 11px;border-radius:99px;font-size:13px;font-weight:600}
+.ex{background:#e2f4e7;color:#17602f}.pl{background:#e4ebf8;color:#274a8a}.es{background:#fbf0d6;color:#6d4c00}.su{background:#e9ebef;color:#414b59}
+.filtro{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 6px}
+.filtro button{padding:9px 16px;border:1px solid #c5cfdf;border-radius:10px;background:#fff;font:inherit;font-size:15px;color:#1c2531;cursor:pointer}
+.filtro b{font-size:20px;color:#3159A1;margin-right:3px}.filtro button[aria-pressed=true]{background:#3159A1;border-color:#3159A1;color:#fff}.filtro button[aria-pressed=true] b{color:#fff}
+.filtro button:focus-visible{outline:3px solid #2A9A50;outline-offset:2px}[hidden]{display:none!important}
+.nota.fim{margin:18px 0 0}
+.cred{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;background:#fff;border:1px solid #dde3ec;border-radius:12px;padding:24px}
+.cred .cor{grid-column:1/-1;padding-bottom:18px;border-bottom:1px solid #dde3ec}.cred .cor b{font-size:21px}
+.cred small{display:block;margin-bottom:4px;font-size:14px;color:#4d5868}.cred b{font-size:17px}
+.cred ul{margin:0;padding:0;list-style:none}.cred p{margin:6px 0 0;font-size:13px;color:#4d5868}
+@media(max-width:720px){.grade,.lista,.cred{grid-template-columns:1fr}}
 @media(max-width:560px){.w{padding-left:16px;padding-right:16px}.sub{font-size:17px}.inst img{height:38px}}
 </style>
 </head>
@@ -48,12 +65,64 @@ footer{padding:22px 0;background:#fff;border-top:1px solid #dde3ec;font-size:14p
 <a class="proj" href="julgamento-efetivo/"><b>Julgamento Efetivo</b><p>Apoio ao julgamento dos processos mais antigos da Meta 2, junto às varas federais que aceitam a colaboração.</p><span>Abrir o painel</span></a>
 <a class="proj" href="https://nat-ambiental-trf1.github.io/"><b>Justiça Verde e NAT Ambiental</b><p>Gestão colaborativa dos processos ambientais e climáticos: acervo das varas da Amazônia Legal, decisões, estudos técnicos e notícias.</p><span>Abrir o painel</span></a>
 </div>
+<section id="projetos" aria-labelledby="h-proj">
+<h2 class="seg" id="h-proj">Projetos do Ecoar</h2>
+<p class="nota">A primeira etapa do Ecoar selecionou doze projetos, divulgados pelo Edital do Corregedor Regional de 19/11/2026. O painel traz também outras quatro iniciativas conduzidas pela Corregedoria Regional com o mesmo método ou em diálogo com o programa. A segunda etapa termina em 23/04/2027. A adesão das unidades é voluntária, e a condução de cada processo permanece com o juízo.</p>
+<div class="filtro" role="group" aria-label="Filtrar por situação"><button type="button" data-f="" aria-pressed="true"><b>16</b> Todos</button><button type="button" data-f="ex" aria-pressed="false"><b>4</b> Em execução</button><button type="button" data-f="pl" aria-pressed="false"><b>8</b> Em estruturação</button><button type="button" data-f="es" aria-pressed="false"><b>3</b> Em estudo</button><button type="button" data-f="su" aria-pressed="false"><b>1</b> Suspenso</button></div>
+<div class="classe"><h3>Tutela executiva</h3>
+<div class="lista">
+<article class="pj" data-s="ex"><span class="sit ex">Em execução</span><h4>Extinção Automatizada de Execuções Fiscais</h4><p>Reduz o congestionamento das execuções fiscais de baixo valor, a partir de listas conferidas pelo próprio credor. A rotina do PJe insere a minuta, e a sentença cabe ao juiz da causa. Tem quatro frentes: autarquias e fundações, Fazenda Nacional, FGTS e conselhos profissionais.</p><dl><dt>Andamento <span>23/12/2026</span></dt><dd>Frentes das autarquias e da Fazenda Nacional em produção, com novas etapas em preparação. FGTS com unidade-piloto definida, e conselhos profissionais em consulta. A taxa de congestionamento bruta em execução fiscal passou de 90,69%, em junho, para 83,61%, em 30/09/2026.</dd><dt>Consultoria</dt><dd>Juiz Federal Iran Esmeraldo Leite, Telli Britto Rebouças e Anderson de Sousa Peres</dd><dt>Processo SEI</dt><dd>0022916-11.2026.4.01.8000, 0029155-31.2026.4.01.8000, 0010133-72.2026.4.01.8004 e 0039028-55.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Oficial de Justiça, Sistemas de Localização e Cumprimento Remoto</h4><p>Aprimora o trabalho do oficial de justiça com sistemas de localização de pessoas e bens, cumprimento remoto e protocolos digitais.</p><dl><dt>Andamento <span>18/12/2026</span></dt><dd>Plano de trabalho em elaboração. Em estudo, o uso de protocolos digitais para o recebimento de mandados por órgãos públicos.</dd><dt>Consultoria</dt><dd>Célia Silva Faria e John Michael Silva Brito</dd><dt>Processo SEI</dt><dd>0039144-61.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="es"><span class="sit es">Em estudo</span><h4>Núcleo de Pesquisa Patrimonial</h4><p>Propõe um núcleo de inteligência que localize bens de devedores particulares e apoie os juízos na execução, conforme o Provimento n. 255/2026 da Corregedoria Nacional de Justiça.</p><dl><dt>Andamento <span>16/12/2026</span></dt><dd>Manifestações de interesse reunidas. Proposta de instalação em exame.</dd><dt>Processo SEI</dt><dd>0034577-84.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Central de Cumprimento Remoto e Inteligência Processual (CCRIP)</h4><p>Estrutura, na Seção Judiciária do Pará, uma central de cumprimento remoto, a começar pelas diligências que exigiriam carta precatória à Justiça Estadual.</p><dl><dt>Andamento <span>18/12/2026</span></dt><dd>Proposta de teste em análise na Seção Judiciária do Pará, com manifestação favorável da área de mandados.</dd><dt>Consultoria</dt><dd>Juiz Federal Domingos Daniel Moutinho da Conceição Filho</dd><dt>Processo SEI</dt><dd>0008569-40.2026.4.01.8010</dd></dl></article>
+</div></div>
+<div class="classe"><h3>Matéria previdenciária</h3>
+<div class="lista">
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Triagem Previdenciária Assistida por Inteligência Artificial</h4><p>Apoia a triagem dos processos previdenciários e assistenciais com a leitura assistida dos dossiês administrativos. A ferramenta resume e classifica, sob supervisão humana, e não valora prova nem minuta decisão.</p><dl><dt>Andamento <span>19/11/2026</span></dt><dd>Plano de trabalho em elaboração.</dd><dt>Consultoria</dt><dd>Juiz Federal Frank Eugênio Zakalhuk, Israel Azevedo Fabiano e Mariana Godoi da Silva</dd><dt>Processo SEI</dt><dd>0029161-38.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="es"><span class="sit es">Em estudo</span><h4>Núcleos de Justiça 4.0 de Benefícios por Incapacidade</h4><p>Consulta os juízes federais sobre a criação de núcleos digitais para as ações de benefícios por incapacidade, com atenção às condições locais de perícia e conectividade.</p><dl><dt>Andamento <span>21/12/2026</span></dt><dd>Consulta às Seções Judiciárias em curso. As melhorias sugeridas para o PJe estão em análise técnica.</dd><dt>Processo SEI</dt><dd>0029315-56.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="es"><span class="sit es">Em estudo</span><h4>Dupla Competência Previdenciária</h4><p>Estuda a divisão da matéria entre os Juizados Especiais Federais e as varas de procedimento comum, segundo a complexidade, para equilibrar a carga de trabalho.</p><dl><dt>Andamento <span>25/11/2026</span></dt><dd>Estudo do grupo de trabalho concluído. As manifestações das unidades foram reunidas e estão em análise.</dd><dt>Consultoria</dt><dd>Juiz Federal Paulo César Moy Anaisse e Juíza Federal Sandra Lopes Santos de Carvalho</dd><dt>Processo SEI</dt><dd>0016284-66.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Núcleo de Justiça 4.0 do Seguro-Defeso</h4><p>Prepara a proposta de um núcleo digital especializado, para dar resposta uniforme aos processos individuais do seguro-defeso de 2015 e 2016.</p><dl><dt>Andamento <span>19/11/2026</span></dt><dd>Base de dados em atualização, para a proposta de criação do núcleo.</dd><dt>Consultoria</dt><dd>Juíza Federal Dayse Starling Motta, Juiz Federal Hugo Leonardo Abas Frazão e Alexandre Rosa Gomes de Araujo</dd></dl></article>
+</div></div>
+<div class="classe"><h3>Socioambiental e povos tradicionais</h3>
+<div class="lista">
+<article class="pj" data-s="ex"><span class="sit ex">Em execução</span><h4>Justiça Verde 2026-2028</h4><p>Reduz o tempo de tramitação dos processos ambientais da Meta 6, com julgamento concentrado por equipes. Conta com o apoio da Presidência e a participação do NAT Ambiental.</p><dl><dt>Andamento <span>09/12/2026</span></dt><dd>Etapa da 8ª edição em Manaus concluída em 09/12/2026.</dd><dt>Consultoria</dt><dd>Juiz Federal Hugo Leonardo Abas Frazão, Juíza Federal Lívia Cristina Marques Peres e Vanessa Figueiredo de Oliveira</dd><dt>Processo SEI</dt><dd>0025222-50.2026.4.01.8000</dd></dl><a href="https://nat-ambiental-trf1.github.io/">Abrir o painel</a></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Processo Intercultural</h4><p>Assegura a participação direta de povos indígenas, comunidades quilombolas e demais povos tradicionais nos processos que os afetam, com decisões em linguagem simples e traduzidas.</p><dl><dt>Andamento <span>27/11/2026</span></dt><dd>Plano de trabalho em elaboração na Subseção Judiciária de Paragominas.</dd><dt>Consultoria</dt><dd>Juíza Federal Priscila Goulart Garrastazu Xavier e Oziel Miranda da Silva</dd><dt>Processo SEI</dt><dd>0039147-16.2026.4.01.8000</dd></dl></article>
+</div></div>
+<div class="classe"><h3>Litígios estruturais e execução penal</h3>
+<div class="lista">
+<article class="pj" data-s="su"><span class="sit su">Suspenso</span><h4>Demandas Estruturais</h4><p>Identifica as demandas a que o juízo natural atribui tratamento estrutural e apoia as unidades na sua condução.</p><dl><dt>Andamento <span>14/12/2026</span></dt><dd>Levantamento concluído. O projeto está suspenso até que o CNJ edite a resolução sobre processos estruturais.</dd><dt>Consultoria</dt><dd>Juíza Federal Cynthia de Araújo Lima Lopes e Luciane dos Santos Bezerra</dd><dt>Processo SEI</dt><dd>0021817-06.2026.4.01.8000</dd></dl></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Execução Penal</h4><p>Apoia a identificação das execuções penais abrangidas pelo Provimento Coger n. 174/2026, para que o juízo delibere sobre a remessa ao juízo estadual.</p><dl><dt>Andamento <span>19/11/2026</span></dt><dd>Em definição, os meios de identificar as execuções abrangidas.</dd><dt>Consultoria</dt><dd>Juíza Federal Fernanda Gattass Oliveira Fidelis</dd><dt>Processo SEI</dt><dd>0038996-50.2026.4.01.8000</dd></dl></article>
+</div></div>
+<div class="classe"><h3>Gestão das unidades e de pessoas</h3>
+<div class="lista">
+<article class="pj" data-s="ex"><span class="sit ex">Em execução</span><h4>Julgamento Efetivo</h4><p>Apoia o julgamento dos processos mais antigos da Meta 2, junto às varas que aceitam a colaboração. Projeto-piloto autorizado pelo Corregedor Regional em 14/12/2026.</p><dl><dt>Andamento <span>15/12/2026</span></dt><dd>Piloto em curso até 31/12/2026, com aferição do resultado em janeiro.</dd><dt>Processo SEI</dt><dd>0005649-26.2026.4.01.8000</dd></dl><a href="julgamento-efetivo/">Abrir o painel</a></article>
+<article class="pj" data-s="ex"><span class="sit ex">Em execução</span><h4>Julgamento Padronizado das Ações do FGTS (ADI 5.090)</h4><p>Leva às ações de correção das contas do FGTS o método usado nas execuções fiscais: a rotina insere a minuta padrão, e a sentença continua sendo do juiz, que pode retirar o processo do lote.</p><dl><dt>Andamento <span>28/12/2026</span></dt><dd>Projeto aprovado pelo Corregedor Regional. A primeira etapa da automação foi executada em dezembro, e os resultados estão em avaliação.</dd><dt>Processo SEI</dt><dd>0031771-13.2025.4.01.8000</dd></dl></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Central Integrada de Atendimento ao Público</h4><p>Define a função de cada canal de atendimento, com assistente virtual, central em cada Seção Judiciária e Balcão Virtual.</p><dl><dt>Andamento <span>19/11/2026</span></dt><dd>Plano de trabalho em elaboração.</dd><dt>Consultoria</dt><dd>Juiz Federal Rafael Ianner Silva e Izabely Michelle Cavalcante Normando</dd><dt>Processo SEI</dt><dd>0012890-39.2026.4.01.8004</dd></dl></article>
+<article class="pj" data-s="pl"><span class="sit pl">Em estruturação</span><h4>Formação Anual de Servidores em Gestão de Metas</h4><p>Cria, em parceria com o Cedap, programa anual de formação em gestão de metas com novas tecnologias, com fases presenciais nas correições e inspeções.</p><dl><dt>Andamento <span>30/11/2026</span></dt><dd>Edição-piloto na Semana Regional de Inspeção, de 3 a 7 de maio de 2027.</dd><dt>Consultoria</dt><dd>Juiz Federal Cleberson José Rocha, Fábio Nunes Sad, Nathalia Resende Lara Gabriel, Maria Aparecida de Sousa Mendes, Estela Maria Barbosa da Cruz e Jean Carlo Batista de Oliveira</dd><dt>Processo SEI</dt><dd>0029761-59.2026.4.01.8000</dd></dl></article>
+</div></div>
+<p class="nota fim">O Projeto Integração do Sistema Horus ao Sirea, também comunicado na primeira etapa, foi encaminhado à Presidência, que o conduz. A data ao lado do andamento é a do último registro considerado.</p>
+<p class="nota fim">Magistrados e servidores podem comunicar desafios e soluções pelo Formulário Ecoar, na <a href="https://www.trf1.jus.br/trf1/corregedoria-regional/ecoar">página do Ecoar no portal do TRF1</a>.</p>
+</section>
 <h2 class="seg">Painel do Conselho da Justiça Federal</h2>
 <p class="nota">Iniciativa do CJF, com participação de magistrados da 1ª Região. Não é projeto da Corregedoria Regional.</p>
 <div class="grade">
 <a class="proj" href="https://uniformizacao-previdenciaria-cjf.github.io/"><b>Observatório Previdenciário</b><p>Divergências em matéria previdenciária que pedem uniformização de entendimentos, incluída a dupla competência.</p><span>Abrir o painel</span></a>
 </div>
+<section id="creditos" aria-labelledby="h-cred">
+<h2 class="seg" id="h-cred">Créditos</h2>
+<div class="cred">
+<div class="cor"><small>Corregedor Regional da Justiça Federal da 1ª Região</small><b>Desembargador Federal Jamil Rosa de Jesus Oliveira</b></div>
+<div><small>Juízes Federais Auxiliares da Corregedoria Regional</small>
+<ul><li>Saulo José Casali Bahia</li><li>Cynthia de Araújo Lima Lopes</li><li>Evaldo de Oliveira Fernandes Filho</li><li>Cleberson José Rocha</li><li>Bruno César Bandeira Apolinário</li><li>Hugo Leonardo Abas Frazão</li></ul>
+<p>Em ordem de antiguidade.</p></div>
+<div><small>Chefe de Gabinete do Corregedor Regional</small><b>Fábio Nunes Sad</b></div>
+</div>
+</section>
 </main>
 <footer><div class="w"><p>Página de trabalho da Corregedoria Regional, sem caráter oficial. Não substitui o portal do <a href="https://www.trf1.jus.br/">Tribunal Regional Federal da 1ª Região</a>.</p></div></footer>
+<script>
+(function(){var b=document.querySelectorAll('.filtro button');b.forEach(function(x){x.addEventListener('click',function(){var f=x.dataset.f;b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});
+document.querySelectorAll('.pj').forEach(function(p){p.hidden=!!f&&p.dataset.s!==f});document.querySelectorAll('.classe').forEach(function(c){c.hidden=!c.querySelector('.pj:not([hidden])')})})})})();
+</script>
 </body>
 </html>
