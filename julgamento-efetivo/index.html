@@ -65,22 +65,31 @@ footer{margin-top:44px;padding:24px 0 34px;background:#fff;border-top:1px solid 
 @media(max-width:860px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.duas,ol.passos{grid-template-columns:1fr}}
 @media(max-width:560px){.w{padding:0 16px}.marca{gap:14px}.marca svg{width:74px}.marca small{font-size:15px}header .w{padding-top:28px}.inst img{height:40px}header .sub{font-size:17px}.nums b{font-size:34px}.cx{padding:16px}.marcos li{grid-template-columns:1fr;gap:2px}.hb{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 1.8em}}
 @media print{body{background:#fff}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* versão institucional, igual à página inicial do Ecoar */
+html{scroll-behavior:smooth}:root{--azul:#274a8a;--linha:#d5dce7}body{background:#fff}
+header{background:#24477f}header .w{padding-top:30px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 40px;align-items:center}
+.eco{justify-self:start}.eco img{display:block;width:min(150px,40vw);height:auto}h1{grid-column:1;font-size:clamp(28px,4.4vw,38px);line-height:1.15;letter-spacing:-.01em}
+header .sub{grid-column:1;margin:0;font-size:17px}.atu{grid-column:1;margin:0;font-size:14px;opacity:.85}
+.inst{grid-column:2;grid-row:1/5;flex-direction:column;align-items:flex-start;gap:14px;margin:0;padding:4px 0 4px 32px;border-top:0;border-left:1px solid rgba(255,255,255,.35)}.inst img{height:46px}
+.ir{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);font-size:14.5px;font-weight:600}.ir .w{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:thin}.ir a{padding:13px 0;white-space:nowrap;text-decoration:none;color:var(--azul);border-bottom:3px solid transparent}.ir a:hover{border-color:var(--azul)}
+h2{font-size:21px;color:var(--tinta);padding-top:14px;border-top:2px solid var(--azul);scroll-margin-top:62px}
+.cx,.passos li,details{border-radius:6px}.lead{max-width:none}.nums{overflow:hidden;gap:0;border:1px solid var(--linha);border-radius:6px}.nums .cx{border:0;border-left:1px solid var(--linha);border-radius:0;padding:18px 20px}.nums .cx:first-child{border-left:0}.nums b{font-size:30px;color:var(--azul)}.nums span{font-size:14px;line-height:1.35;display:block;margin-top:4px}
+.passos li::before{color:var(--azul);font-size:21px}.hb .t i{border-radius:0 2px 2px 0}.passos b{font-size:16px}footer{background:var(--fundo)}
+@media(max-width:860px){header .w{grid-template-columns:1fr}.inst{grid-column:1;grid-row:auto;padding:14px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.35)}.nums .cx:nth-child(3){border-left:0}.nums .cx:nth-child(n+3){border-top:1px solid var(--linha)}}
+@media(max-width:560px){.nums .cx{padding:14px}.nums b{font-size:26px}}
+@media print{.ir{display:none}}
 </style>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header>
-<svg class="ondas" viewBox="0 0 620 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="58"><path d="M330 -60A440 440 0 0 1 330 480"/><path d="M430 -130A560 560 0 0 1 430 550"/></g></svg>
-<div class="w">
-<div class="marca">
-<svg viewBox="-6 -14 140 148" fill="none" stroke="#fff" aria-hidden="true"><path d="M1 60L25 83L61 36" stroke-width="13"/><g stroke-width="9.5"><path d="M75.2 16.9A70 70 0 0 1 75.2 103.1"/><path d="M89.3 5.8A88 88 0 0 1 89.3 114.2"/><path d="M103.5 -5.3A106 106 0 0 1 103.5 125.3"/></g></svg>
-<div><small>PROJETO</small><h1>JULGAMENTO EFETIVO</h1></div>
-</div>
+<header><div class="w">
+<a class="eco" href="../"><img src="img/ecoar-branco.png" width="1400" height="576" alt="Projeto Ecoar: voltar à página inicial"></a>
+<h1>Julgamento Efetivo</h1>
 <p class="sub">Apoio ao julgamento dos processos mais antigos da Meta 2, junto às varas federais que aceitam a colaboração.</p>
-<div class="inst"><img src="img/ecoar-branco.png" width="1400" height="576" alt="Projeto Ecoar"><span>Corregedoria Regional da<br>Justiça Federal da 1ª Região</span><img src="img/jf-branco.png" width="1079" height="255" alt="Justiça Federal, Tribunal Regional Federal da 1ª Região"></div>
-</div>
-</header>
-<p class="fase"><span class="w" style="display:block"><b id="fase">Piloto de 20 a 31/12/2026</b> · Atualizado em <span id="atz">21/12/2026</span></span></p>
+<p class="atu"><span id="fase">Piloto de 20 a 31/12/2026</span> · Atualizado em <span id="atz">21/12/2026</span></p>
+<div class="inst"><span>Corregedoria Regional da<br>Justiça Federal da 1ª Região</span><img src="img/jf-branco.png" width="1079" height="255" alt="Justiça Federal, Tribunal Regional Federal da 1ª Região"></div>
+</div></header>
+<nav class="ir" aria-label="Seções do painel"><div class="w"><a href="../">← Projetos do Ecoar</a><a href="#h-num">Números</a><a href="#h-and">Andamento</a><a href="#h-ac">Processos</a><a href="#h-como">Funcionamento</a><a href="#h-mar">Marcos</a><a href="#h-faq">Perguntas frequentes</a></div></nav>
 <main id="conteudo" class="w">
 
 <section aria-labelledby="h-num"><h2 id="h-num">O piloto em números</h2>
@@ -96,7 +105,7 @@ footer{margin-top:44px;padding:24px 0 34px;background:#fff;border-top:1px solid 
 <p class="lead">Os números aparecem em conjunto, sem divisão por unidade, magistrado ou servidor.</p>
 <div class="cx" id="and" aria-live="polite"></div></section>
 
-<section aria-labelledby="h-ac"><h2 id="h-ac">Que processos são esses</h2>
+<section aria-labelledby="h-ac"><h2 id="h-ac">Perfil dos processos</h2>
 <p class="lead">Quase um terço trata de improbidade administrativa. O mais antigo foi distribuído em 2002.</p>
 <div class="duas">
 <div class="cx"><h3>Por ano de distribuição</h3><p class="nota">Número de processos, conforme o ano que consta da numeração</p>
@@ -144,14 +153,14 @@ function anos(d){
  for(var g=0;g<=top;g+=5){el('line',{x1:x0,x2:W,y1:b-g*k,y2:b-g*k,stroke:g?'#e6ebf2':'#9aa5b5'},s);el('text',{x:x0-6,y:b-g*k+4,'text-anchor':'end','font-size':12},s,g)}
  d.forEach(function(r,i){var x=x0+i*pw,w=Math.min(16,pw-4),cx=x+pw/2,t=r.meta_2a+r.meta_2b,G=el('g',{'class':'col',tabindex:t?0:-1,role:'img'},s);
   el('rect',{x:x,y:0,width:pw,height:b,fill:'transparent'},G);
-  var v=r.meta_2a||r.meta_2b,h=v*k;if(v)el('path',{'class':'v',d:'M'+(cx-w/2)+' '+b+'V'+(b-h+4)+'q0-4 4-4h'+(w-8)+'q4 0 4 4V'+b+'z',fill:r.meta_2a?'#3159A1':'#2A9A50'},G);
+  var v=r.meta_2a||r.meta_2b,h=v*k;if(v)el('path',{'class':'v',d:'M'+(cx-w/2)+' '+b+'V'+(b-h+4)+'q0-4 4-4h'+(w-8)+'q4 0 4 4V'+b+'z',fill:r.meta_2a?'#274a8a':'#2A9A50'},G);
   if((r.ano-d[0].ano)%4===0)el('text',{x:cx,y:b+18,'text-anchor':'middle','font-size':12},s,r.ano);
   if(t)liga(G,r.ano+': '+pl(t)+', Meta '+(r.meta_2a?'2A':'2B'));else G.setAttribute('aria-hidden','true')});
  $('t-ano').innerHTML='<table><thead><tr><th>Ano</th><th>Meta 2A</th><th>Meta 2B</th></tr></thead><tbody>'+d.filter(function(r){return r.meta_2a+r.meta_2b}).map(function(r){return '<tr><td>'+(+r.ano)+'</td><td>'+(+r.meta_2a)+'</td><td>'+(+r.meta_2b)+'</td></tr>'}).join('')+'</tbody></table>'}
 function mat(d,tot){var mx=Math.max.apply(null,d.map(function(r){return r.processos}));d.forEach(function(r){var e=document.createElement('div');e.className='hb';e.innerHTML='<span></span><span class="t"><i></i></span><b></b>';e.children[0].textContent=r.materia;e.querySelector('i').style.width=100*r.processos/mx+'%';e.children[2].textContent=r.processos;e.title=pl(r.processos)+', '+Math.round(100*r.processos/tot)+'% do total';$('g-mat').appendChild(e)})}
 function and(a,tot){var c=$('and');
- if(a.julgados==null){c.innerHTML='<div class="esp"><svg viewBox="0 0 24 24" fill="none" stroke="#3159A1" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><h3>Aguardando o primeiro registro</h3><p style="margin:0"></p></div></div>';c.querySelector('p').textContent=a.observacao||'';return}
- var j=+a.julgados,v=+a.devolvidos||0,x=+a.em_exame||0,r=Math.max(0,tot-j-v-x),P=[['Julgados',j,'#2A9A50'],['Em exame ou em minuta',x,'#3159A1'],['Devolvidos à vara na triagem',v,'#8a94a6'],['A examinar',r,'#dde3ec']];
+ if(a.julgados==null){c.innerHTML='<div class="esp"><svg viewBox="0 0 24 24" fill="none" stroke="#274a8a" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><h3>Aguardando o primeiro registro</h3><p style="margin:0"></p></div></div>';c.querySelector('p').textContent=a.observacao||'';return}
+ var j=+a.julgados,v=+a.devolvidos||0,x=+a.em_exame||0,r=Math.max(0,tot-j-v-x),P=[['Julgados',j,'#2A9A50'],['Em exame ou em minuta',x,'#274a8a'],['Devolvidos à vara na triagem',v,'#8a94a6'],['A examinar',r,'#dde3ec']];
  c.innerHTML='<h3></h3><div class="prog" aria-hidden="true"></div><div class="leg" style="flex-wrap:wrap"></div><p class="nota" style="margin:0"></p>';
  c.querySelector('h3').textContent=j+' de '+tot+' processos julgados';
  P.forEach(function(p){if(p[1]){var i=document.createElement('i');i.style.background=p[2];i.style.flex=p[1]+' 0 0';c.querySelector('.prog').appendChild(i)}var s=document.createElement('span'),q=document.createElement('i');q.style.background=p[2];s.appendChild(q);s.appendChild(document.createTextNode(p[0]+': '+p[1]));c.querySelector('.leg').appendChild(s)});
