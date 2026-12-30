@@ -13,13 +13,13 @@
 <meta name="description" content="Painel de monitoramento do piloto Julgamento Efetivo: apoio ao julgamento dos processos mais antigos da Meta 2 na Justiça Federal da 1ª Região.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
 <style>
-:root{--vinho:#7A1F3D;--ocre:#B87A14;--tinta:#1c2531;--sec:#4d5868;--linha:#E6DCD9;--fundo:#FAF6F4}
+:root{--violeta:#4A3D82;--cinza:#7E88AD;--tinta:#1c2531;--sec:#4d5868;--linha:#DAD9E6;--fundo:#F6F6FA}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.6 Inter,system-ui,Arial,sans-serif;color:var(--tinta);background:var(--fundo)}
-a{color:var(--vinho)}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--ocre);outline-offset:2px}
+a{color:var(--violeta)}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--cinza);outline-offset:2px}
 .pular{position:absolute;left:-9999px}.pular:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
 .w{max-width:1080px;margin:0 auto;padding:0 24px}
-header{position:relative;overflow:hidden;color:#fff;background:linear-gradient(90deg,#4A1026 0%,#7F2342 55%,#A9602A 118%)}
+header{position:relative;overflow:hidden;color:#fff;background:linear-gradient(90deg,#2A2250 0%,#4A3D82 55%,#6C7698 118%)}
 header .ondas{position:absolute;right:0;top:0;height:100%;width:620px;pointer-events:none}
 header .w{position:relative;padding-top:44px;padding-bottom:32px}
 .marca{display:flex;align-items:center;gap:26px}
@@ -32,7 +32,7 @@ header .sub{margin:20px 0 0;font-size:19px;max-width:40em}
 .fase{margin:0;padding:12px 0;background:#fff;border-bottom:1px solid var(--linha);font-size:15px;color:var(--sec)}
 .fase b{color:var(--tinta)}
 section{padding:36px 0 0}
-h2{margin:0 0 6px;font-size:25px;line-height:1.25;color:var(--vinho)}
+h2{margin:0 0 6px;font-size:25px;line-height:1.25;color:var(--violeta)}
 .lead{margin:0 0 18px;max-width:46em;color:var(--sec)}
 .cx{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:22px}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -43,8 +43,8 @@ h3{margin:0 0 4px;font-size:17px;line-height:1.35}
 .nota{margin:0 0 14px;font-size:14px;color:var(--sec)}
 .leg{display:flex;gap:18px;font-size:14px;margin:0 0 8px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .hb{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr) 2em;gap:10px;align-items:center;font-size:15px;line-height:1.3;padding:7px 0}
-.hb .t{height:18px}.hb .t i{display:block;height:100%;background:var(--vinho);border-radius:0 4px 4px 0}
-.hb b{text-align:right}.hb:hover .t i{background:#5C152D}
+.hb .t{height:18px}.hb .t i{display:block;height:100%;background:var(--violeta);border-radius:0 4px 4px 0}
+.hb b{text-align:right}.hb:hover .t i{background:#352B63}
 svg text{font-family:Inter,system-ui,Arial,sans-serif;fill:var(--sec)}
 .col:hover rect.v,.col:focus rect.v{opacity:.8}.col{outline-offset:-2px}
 #dica{position:fixed;z-index:20;pointer-events:none;background:var(--tinta);color:#fff;font-size:14px;line-height:1.4;padding:7px 10px;border-radius:7px;display:none}
@@ -53,28 +53,28 @@ svg text{font-family:Inter,system-ui,Arial,sans-serif;fill:var(--sec)}
 .esp svg{flex:none;width:40px;height:40px}
 ol.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:p}
 .passos li{counter-increment:p;background:#fff;border:1px solid var(--linha);border-radius:12px;padding:18px;font-size:15px;line-height:1.5}
-.passos li::before{content:counter(p);display:block;font-size:28px;font-weight:800;color:var(--ocre);line-height:1.1}
+.passos li::before{content:counter(p);display:block;font-size:28px;font-weight:800;color:var(--cinza);line-height:1.1}
 .passos b{display:block;font-size:17px;margin:4px 0}
 .marcos{list-style:none;margin:0;padding:0}.marcos li{display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--linha)}.marcos li:first-child{border-top:0;padding-top:0}.marcos li:last-child{padding-bottom:0}
 .marcos time,.marcos span.d{font-weight:600}
 details{background:#fff;border:1px solid var(--linha);border-radius:12px;margin:0 0 10px;padding:0 20px}
 summary{cursor:pointer;font-weight:600;padding:14px 0}details p{margin:0 0 16px;max-width:46em}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--linha)}td+td,th+th{text-align:right}
-.tab{border:0;padding:0;margin:14px 0 0}.tab summary{font-size:14px;padding:4px 0;color:var(--vinho)}
+.tab{border:0;padding:0;margin:14px 0 0}.tab summary{font-size:14px;padding:4px 0;color:var(--violeta)}
 footer{margin-top:44px;padding:24px 0 34px;background:#fff;border-top:1px solid var(--linha);font-size:14px;color:var(--sec)}footer p{margin:0 0 8px;max-width:62em}
 @media(max-width:860px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.duas,ol.passos{grid-template-columns:1fr}}
 @media(max-width:560px){.w{padding:0 16px}.marca{gap:14px}.marca svg{width:74px}.marca small{font-size:15px}header .w{padding-top:28px}.inst img{height:40px}header .sub{font-size:17px}.nums b{font-size:34px}.cx{padding:16px}.marcos li{grid-template-columns:1fr;gap:2px}.hb{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 1.8em}}
 @media print{body{background:#fff}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-/* mesma estrutura da página inicial do Ecoar, com cores próprias: vinho e ocre */
-html{scroll-behavior:smooth}:root{--vinho:#7A1F3D;--linha:#E0D5D2}body{background:#fff}
-header{background:linear-gradient(100deg,#4A1026 0%,#7F2342 55%,#A9602A 112%)}header .w{padding-top:30px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 40px;align-items:center}
+/* mesma estrutura da página inicial do Ecoar, com cores próprias: violeta e cinza-azulado */
+html{scroll-behavior:smooth}:root{--violeta:#4A3D82;--linha:#DAD9E6}body{background:#fff}
+header{background:linear-gradient(100deg,#2A2250 0%,#4A3D82 55%,#6C7698 112%)}header .w{padding-top:30px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 40px;align-items:center}
 .eco{justify-self:start}.eco img{display:block;width:min(150px,40vw);height:auto}h1{grid-column:1;font-size:clamp(28px,4.4vw,38px);line-height:1.15;letter-spacing:-.01em}
 header .sub{grid-column:1;margin:0;font-size:17px}.atu{grid-column:1;margin:0;font-size:14px;opacity:.85}
 .inst{grid-column:2;grid-row:1/6;flex-direction:column;align-items:flex-start;gap:14px;margin:0;padding:4px 0 4px 32px;border-top:0;border-left:1px solid rgba(255,255,255,.35)}.inst img{height:46px}
-.ir{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);font-size:14.5px;font-weight:600}.ir .w{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:thin}.ir a{padding:13px 0;white-space:nowrap;text-decoration:none;color:var(--vinho);border-bottom:3px solid transparent}.ir a:hover{border-color:var(--vinho)}
-h2{font-size:21px;color:var(--tinta);padding-top:14px;border-top:2px solid var(--vinho);scroll-margin-top:62px}
-.cx,.passos li,details{border-radius:6px}.lead{max-width:none}.nums{overflow:hidden;gap:0;border:1px solid var(--linha);border-radius:6px}.nums .cx{border:0;border-left:1px solid var(--linha);border-radius:0;padding:18px 20px}.nums .cx:first-child{border-left:0}.nums b{font-size:30px;color:var(--vinho)}.nums span{font-size:14px;line-height:1.35;display:block;margin-top:4px}
-.passos li::before{color:var(--vinho);font-size:21px}.hb .t i{border-radius:0 2px 2px 0}.passos b{font-size:16px}footer{background:var(--fundo)}
+.ir{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);font-size:14.5px;font-weight:600}.ir .w{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:thin}.ir a{padding:13px 0;white-space:nowrap;text-decoration:none;color:var(--violeta);border-bottom:3px solid transparent}.ir a:hover{border-color:var(--violeta)}
+h2{font-size:21px;color:var(--tinta);padding-top:14px;border-top:2px solid var(--violeta);scroll-margin-top:62px}
+.cx,.passos li,details{border-radius:6px}.lead{max-width:none}.nums{overflow:hidden;gap:0;border:1px solid var(--linha);border-radius:6px}.nums .cx{border:0;border-left:1px solid var(--linha);border-radius:0;padding:18px 20px}.nums .cx:first-child{border-left:0}.nums b{font-size:30px;color:var(--violeta)}.nums span{font-size:14px;line-height:1.35;display:block;margin-top:4px}
+.passos li::before{color:var(--violeta);font-size:21px}.hb .t i{border-radius:0 2px 2px 0}.passos b{font-size:16px}footer{background:var(--fundo)}
 @media(max-width:860px){header .w{grid-template-columns:1fr}.inst{grid-column:1;grid-row:auto;padding:14px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.35)}.nums .cx:nth-child(3){border-left:0}.nums .cx:nth-child(n+3){border-top:1px solid var(--linha)}}
 @media(max-width:560px){.nums .cx{padding:14px}.nums b{font-size:26px}}
 @media print{.ir{display:none}}
@@ -111,7 +111,7 @@ h2{font-size:21px;color:var(--tinta);padding-top:14px;border-top:2px solid var(-
 <p class="lead">Quase um terço trata de improbidade administrativa. O mais antigo foi distribuído em 2002.</p>
 <div class="duas">
 <div class="cx"><h3>Por ano de distribuição</h3><p class="nota">Número de processos, conforme o ano que consta da numeração</p>
-<div class="leg"><span><i style="background:var(--vinho)"></i>Meta 2A</span><span><i style="background:var(--ocre)"></i>Meta 2B</span></div>
+<div class="leg"><span><i style="background:var(--violeta)"></i>Meta 2A</span><span><i style="background:var(--cinza)"></i>Meta 2B</span></div>
 <div id="g-ano"></div><details class="tab"><summary>Ver em tabela</summary><div id="t-ano"></div></details></div>
 <div class="cx"><h3>Por matéria</h3><p class="nota">Número de processos, agrupados pelo assunto cadastrado</p><div id="g-mat"></div>
 <p class="nota" style="margin:14px 0 0">"Outras matérias" reúne tributos, saúde, educação, servidores e assuntos com poucos processos.</p></div>
@@ -152,17 +152,17 @@ function liga(e,t){e.setAttribute('aria-label',t);e.addEventListener('mouseenter
 addEventListener('scroll',some,{passive:true});
 function anos(d){
  var W=460,H=230,b=200,x0=24,pw=(W-x0-10)/d.length,mx=Math.max.apply(null,d.map(function(r){return r.meta_2a+r.meta_2b})),top=Math.ceil(mx/5)*5,k=(b-14)/top,s=el('svg',{viewBox:'0 0 '+W+' '+H,width:'100%',role:'group','aria-label':'Processos por ano de distribuição'},$('g-ano'));
- for(var g=0;g<=top;g+=5){el('line',{x1:x0,x2:W,y1:b-g*k,y2:b-g*k,stroke:g?'#EDE6E4':'#A99C98'},s);el('text',{x:x0-6,y:b-g*k+4,'text-anchor':'end','font-size':12},s,g)}
+ for(var g=0;g<=top;g+=5){el('line',{x1:x0,x2:W,y1:b-g*k,y2:b-g*k,stroke:g?'#E7E7F0':'#9A9BB0'},s);el('text',{x:x0-6,y:b-g*k+4,'text-anchor':'end','font-size':12},s,g)}
  d.forEach(function(r,i){var x=x0+i*pw,w=Math.min(16,pw-4),cx=x+pw/2,t=r.meta_2a+r.meta_2b,G=el('g',{'class':'col',tabindex:t?0:-1,role:'img'},s);
   el('rect',{x:x,y:0,width:pw,height:b,fill:'transparent'},G);
-  var v=r.meta_2a||r.meta_2b,h=v*k;if(v)el('path',{'class':'v',d:'M'+(cx-w/2)+' '+b+'V'+(b-h+4)+'q0-4 4-4h'+(w-8)+'q4 0 4 4V'+b+'z',fill:r.meta_2a?'#7A1F3D':'#B87A14'},G);
+  var v=r.meta_2a||r.meta_2b,h=v*k;if(v)el('path',{'class':'v',d:'M'+(cx-w/2)+' '+b+'V'+(b-h+4)+'q0-4 4-4h'+(w-8)+'q4 0 4 4V'+b+'z',fill:r.meta_2a?'#4A3D82':'#7E88AD'},G);
   if((r.ano-d[0].ano)%4===0)el('text',{x:cx,y:b+18,'text-anchor':'middle','font-size':12},s,r.ano);
   if(t)liga(G,r.ano+': '+pl(t)+', Meta '+(r.meta_2a?'2A':'2B'));else G.setAttribute('aria-hidden','true')});
  $('t-ano').innerHTML='<table><thead><tr><th>Ano</th><th>Meta 2A</th><th>Meta 2B</th></tr></thead><tbody>'+d.filter(function(r){return r.meta_2a+r.meta_2b}).map(function(r){return '<tr><td>'+(+r.ano)+'</td><td>'+(+r.meta_2a)+'</td><td>'+(+r.meta_2b)+'</td></tr>'}).join('')+'</tbody></table>'}
 function mat(d,tot){var mx=Math.max.apply(null,d.map(function(r){return r.processos}));d.forEach(function(r){var e=document.createElement('div');e.className='hb';e.innerHTML='<span></span><span class="t"><i></i></span><b></b>';e.children[0].textContent=r.materia;e.querySelector('i').style.width=100*r.processos/mx+'%';e.children[2].textContent=r.processos;e.title=pl(r.processos)+', '+Math.round(100*r.processos/tot)+'% do total';$('g-mat').appendChild(e)})}
 function and(a,tot){var c=$('and');
- if(a.julgados==null){c.innerHTML='<div class="esp"><svg viewBox="0 0 24 24" fill="none" stroke="#7A1F3D" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><h3>Aguardando o primeiro registro</h3><p style="margin:0"></p></div></div>';c.querySelector('p').textContent=a.observacao||'';return}
- var j=+a.julgados,v=+a.devolvidos||0,x=+a.em_exame||0,r=Math.max(0,tot-j-v-x),P=[['Julgados',j,'#7A1F3D'],['Em exame ou em minuta',x,'#B87A14'],['Devolvidos à vara na triagem',v,'#8F8683'],['A examinar',r,'#E6DCD9']];
+ if(a.julgados==null){c.innerHTML='<div class="esp"><svg viewBox="0 0 24 24" fill="none" stroke="#4A3D82" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><h3>Aguardando o primeiro registro</h3><p style="margin:0"></p></div></div>';c.querySelector('p').textContent=a.observacao||'';return}
+ var j=+a.julgados,v=+a.devolvidos||0,x=+a.em_exame||0,r=Math.max(0,tot-j-v-x),P=[['Julgados',j,'#4A3D82'],['Em exame ou em minuta',x,'#7E88AD'],['Devolvidos à vara na triagem',v,'#A3A7B5'],['A examinar',r,'#DAD9E6']];
  c.innerHTML='<h3></h3><div class="prog" aria-hidden="true"></div><div class="leg" style="flex-wrap:wrap"></div><p class="nota" style="margin:0"></p>';
  c.querySelector('h3').textContent=j+' de '+tot+' processos julgados';
  P.forEach(function(p){if(p[1]){var i=document.createElement('i');i.style.background=p[2];i.style.flex=p[1]+' 0 0';c.querySelector('.prog').appendChild(i)}var s=document.createElement('span'),q=document.createElement('i');q.style.background=p[2];s.appendChild(q);s.appendChild(document.createTextNode(p[0]+': '+p[1]));c.querySelector('.leg').appendChild(s)});
